@@ -1,0 +1,91 @@
+{
+  "id": "case-osca-practice-1-001",
+  "version": "1.0",
+  "createdAt": "2026-07-13T01:30:46.522Z",
+  "meta": {
+    "category": [
+      "NIHL",
+      "Sudden SNHL",
+      "Vestibular"
+    ],
+    "difficulty": "moderate",
+    "clinicianNotes": "This is a practice OSCA case based off a real patient - history is complex, sensorineural hearing-loss in left ear was sudden"
+  },
+  "patient": {
+    "name": "OSCA Practice Case 1",
+    "age": "67",
+    "occupation": "Retired Printer",
+    "pronoun": "she/her",
+    "medicalKnowledge": "basic",
+    "personality": "neutral",
+    "chattiness": 2,
+    "additionalNotes": "",
+    "caregiverName": "",
+    "caregiverRelationship": ""
+  },
+  "history": {
+    "reasonForAppointment": "Referred by GP due to complaints of difficulty hearing in background noise situation.",
+    "previousHearingTest": {
+      "had": true,
+      "details": "She had some hearing tests done around 40 years ago when she lost her hearing in the left ear suddenly. [ASK: what did the test show] It showed a permanent hearing loss with only some residual hearing for low pitched sounds. Hearing in the right ear has been good, although she is wondering if it has been getting worse over the last few years."
+    },
+    "hearing": {
+      "betterEar": "right",
+      "decline": "sudden",
+      "declineDetails": "First noticed around 40 years ago, sudden loss while gardening. [ASK: what she was doing / what happened] Was straining while pulling out a plant and then suddenly lost her hearing and got dizzy at the same time. Now she has had difficulties hearing in groups and in background noise and finds it difficult to locate where a sound is coming from. [ASK: has this changed recently] This has gradually been getting more noticeable over the last few years - particularly as she has been doing more social activities with family and friends since she retired."
+    },
+    "hearingAids": {
+      "current": false,
+      "details": ""
+    },
+    "tinnitus": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "balance": {
+      "concern": "vertigo",
+      "details": "Had vertigo briefly when she lost her hearing, but never again. She felt like she was falling down over and over again.\n[ASK: was the room spinning or was it her] She was outside when it happened, so it wasn't the room spinning — the world felt like it was spinning.\n[ASK: how long did it last] This lasted for a day or so.\n[ASK: did she see anyone about it] She saw an ENT specialist at the time."
+    },
+    "earHealth": {
+      "experiences": [
+        "noConcerns"
+      ],
+      "details": ""
+    },
+    "ent": {
+      "seen": true,
+      "history": [
+        "scans"
+      ],
+      "details": "When she had her sudden hearing loss she saw an ENT specialist.\n[ASK: did she have any scans / tests] She had an MRI, which was normal.\n[ASK: what caused it / what was the diagnosis] She was diagnosed with a perilymph fistula in the left ear."
+    },
+    "generalHealth": {
+      "hospitalizations": "[ASK: any surgeries or hospitalisations] 10 years ago, she had a small benign tumor removed on her right earlobe - did not affect her hearing.\n[ASK: any other hospitalisations / recent health issues] Last year, small stroke while on holiday which so far has only affected her ability to write.",
+      "headInjuries": false,
+      "headInjuriesDetails": "",
+      "pastInfections": [
+        "mumps"
+      ],
+      "pastInfectionsDetails": "Had mumps as a child - did not affect her hearing.",
+      "majorIllnesses": "Has high blood pressure but managed well with medication",
+      "medications": "Amlodipine 5mg daily"
+    },
+    "noiseHistory": {
+      "type": [
+        "occupational"
+      ],
+      "details": "Worked with factory like noise for 10 years in a Print shop (industrial printers).\n[ASK: did she wear hearing protection] She mostly wore earmuffs."
+    },
+    "familyHistory": {
+      "has": false,
+      "details": ""
+    },
+    "otherConcerns": "Concerned about losing hearing in her good ear. Is it safe for her to wear a hearing aid on that side?"
+  }
+}
