@@ -2,6 +2,7 @@
 
 const SESSION_TOKEN_KEY = 'audiology-sim-session-token';
 const PROXY_URL_KEY = 'audiology-sim-proxy-url';
+const STUDENT_NAME_KEY = 'audiology-sim-student-name';
 const DEFAULT_PROXY_URL = 'https://audiology-sim.mpsanders.workers.dev';
 
 export function getSessionToken() {
@@ -10,6 +11,14 @@ export function getSessionToken() {
 
 export function setSessionToken(token) {
   sessionStorage.setItem(SESSION_TOKEN_KEY, token);
+}
+
+export function getStudentName() {
+  return localStorage.getItem(STUDENT_NAME_KEY) || '';
+}
+
+export function setStudentName(name) {
+  localStorage.setItem(STUDENT_NAME_KEY, name);
 }
 
 export function getProxyUrl() {

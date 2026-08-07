@@ -1,5 +1,5 @@
 import { getCases, loadBundledCases, saveCase, buildSystemPrompt, isPaediatricCase } from './cases.js';
-import { sendMessage, getAiReview, getSuggestedQuestions, getSessionToken, setSessionToken, getProxyUrl, setProxyUrl } from './api.js';
+import { sendMessage, getAiReview, getSuggestedQuestions, getSessionToken, setSessionToken, getProxyUrl, setProxyUrl, getStudentName, setStudentName } from './api.js';
 
 // Matches the mobile breakpoint in css/styles.css (@media max-width: 768px).
 function isMobileViewport() {
@@ -984,6 +984,7 @@ async function showMcOptions() {
 document.addEventListener('DOMContentLoaded', async () => {
   // Auth
   checkAuth();
+  checkStudentName();
   initTTS();
   initSpeech();
   initHintPanel();
@@ -1000,10 +1001,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); handleSend(); }
   });
   document.getElementById('chatInput')?.addEventListener('input', autoResize);
-  document.getElementById('btnEndSession')?.addEventListener('click', endSession);
-  document.getElementById('btnCloseReport')?.addEventListener('click', () => {
+  document.getElementById('btnEndSession')?.addEventListener('click', () => endSession());
+  document.getElementById('btnContinueSession')?.addEventListener('click', () => {
     document.getElementById('reportOverlay').classList.remove('visible');
+    startTimer();
+    if (!isMobileViewport()) document.getElementById('chatInput')?.focus();
   });
+  document.getElementById('btnSaveStudentName')?.addEventListener('click', saveStudentName);
   document.getElementById('btnNewSession')?.addEventListener('click', () => {
     document.getElementById('reportOverlay').classList.remove('visible');
     showSetup();
@@ -1066,6 +1070,26 @@ function showSettingsModal() {
     document.getElementById('settingsToken').value = getSessionToken();
     modal.style.display = 'flex';
   }
+}
+
+// ── Student name check ──
+function checkStudentName() {
+  if (!getStudentName()) {
+    const modal = document.getElementById('studentNameModal');
+    if (modal) modal.style.display = 'flex';
+  }
+}
+
+function saveStudentName() {
+  const name = document.getElementById('studentNameInput')?.value?.trim();
+  const errorEl = document.getElementById('studentNameError');
+  if (!name) {
+    if (errorEl) errorEl.textContent = 'Please enter your name';
+    return;
+  }
+  if (errorEl) errorEl.textContent = '';
+  setStudentName(name);
+  document.getElementById('studentNameModal').style.display = 'none';
 }
 
 function saveSettings() {
@@ -1304,7 +1328,7 @@ async function handleSend(fromMc = false) {
 
     if (endedForUnprofessional) {
       toast('The patient asked to speak with a supervisor and ended the session.', 'error');
-      endSession();
+      endSession('unprofessional');
       return;
     }
 
@@ -1417,11 +1441,14 @@ function renderCoverage() {
 }
 
 // ── End session / report ──
-function endSession() {
+function endSession(reason) {
   stopSpeaking();
   stopTimer();
   const overlay = document.getElementById('reportOverlay');
   if (!overlay) return;
+
+  const continueBtn = document.getElementById('btnContinueSession');
+  if (continueBtn) continueBtn.style.display = reason === 'unprofessional' ? 'none' : '';
 
   const total = COVERAGE_SECTIONS.length;
   const covered = COVERAGE_SECTIONS.filter(s => coveredSections.has(s.key)).length;
@@ -1654,8 +1681,11 @@ function generatePdfReport() {
     paragraph('No messages exchanged.');
   }
 
-  const filenameSafe = patientName.replace(/\s+/g, '-').toLowerCase() || 'session';
-  doc.save(`session-report-${filenameSafe}-${new Date().toISOString().slice(0, 10)}.pdf`);
+  const sanitize = s => s.trim().replace(/\s+/g, '_').replace(/[^\w-]/g, '');
+  const caseSafe = sanitize(patientName) || 'Case';
+  const studentSafe = sanitize(getStudentName()) || 'Student';
+  const dateStr = new Date().toISOString().slice(0, 10);
+  doc.save(`history-sim ${caseSafe} ${studentSafe} ${dateStr}.pdf`);
 }
 
 // ── AI Review ──
