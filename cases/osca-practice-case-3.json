@@ -1,0 +1,94 @@
+{
+  "id": "case-osca-practice-3-001",
+  "version": "1.0",
+  "createdAt": "2026-08-06T21:52:35.334Z",
+  "meta": {
+    "category": [
+      "Presbycusis",
+      "Conductive/Otitis media",
+      "Tinnitus-predominant"
+    ],
+    "difficulty": "moderate",
+    "clinicianNotes": "This is a practice OSCA case based off a real patient - He has long term middle ear issues as a result of repeated ear infections since he was in his twenties. His left ear regularly has discharge and pain. He has had surgery to repair the left ear drum due to scarring 15-20 years ago and lots of grommets since."
+  },
+  "patient": {
+    "name": "OSCA Practice Case 3",
+    "age": "81",
+    "occupation": "Retired",
+    "pronoun": "he/him",
+    "medicalKnowledge": "basic",
+    "personality": "neutral",
+    "chattiness": 2,
+    "additionalNotes": "",
+    "caregiverName": "",
+    "caregiverRelationship": ""
+  },
+  "history": {
+    "reasonForAppointment": "Referred by GP due to pain in his left ear and long-term hearing loss.",
+    "previousHearingTest": {
+      "had": true,
+      "details": "Many hearing tests for more than 20 years"
+    },
+    "hearing": {
+      "betterEar": "right",
+      "decline": "sudden",
+      "declineDetails": "Sudden loss 20 years ago after syringing. Hearing fluctuates with seasons. He finds it very difficult to understand people in group situations and in background noise and finds it difficult to locate where a sound is coming from"
+    },
+    "hearingAids": {
+      "current": true,
+      "details": "BTE hearing aids with moulds. Current hearing aids are 8 years old."
+    },
+    "tinnitus": {
+      "present": true,
+      "location": "bothWorseRight",
+      "details": "High pitched whooshing sound, like the sound between radio stations. He has had tinnitus 20+ years, started when his hearing changed. He is used to it now and lives with it. Tinnitus is worse in quiet."
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "balance": {
+      "concern": "imbalance",
+      "details": "He has occasional dizziness but feels that is related to blood pressure. He feels off balance 3 or 4 times per year and has done for as long as he has had hearing issues, more than 20 years. He has discussed this with his ENT."
+    },
+    "earHealth": {
+      "experiences": [
+        "auralPressure",
+        "auralPain",
+        "auralDrainage",
+        "earInfections"
+      ],
+      "details": "His left ear regularly has discharge, pressure and pain. \n[ASK: if he has any sinus issues] he has a postnasal drip\n[ASK: if he has had ear infections] He has had ear infections for more than 20 years."
+    },
+    "ent": {
+      "seen": true,
+      "history": [
+        "surgery",
+        "treatment"
+      ],
+      "details": "He has had ear infections since 1974 and has seen ENT specialists for more than 20 years.\nHe has had recurrent otitis media with effusion since 1974. \n[ASK: what caused it / what was the diagnosis] recurrent otitis media with effusion since 1974.  Left ear drum is thickened by tympanosclerosis.\n[ASK: did he have any surgery or treatment / tests] 12 Grommets inserted in the right ear and 2 grommets in the left ear since 1974."
+    },
+    "generalHealth": {
+      "hospitalizations": "Hernia\nAbscess on tailbone\nUrology surgery",
+      "headInjuries": true,
+      "headInjuriesDetails": "Head injury when hammer head came off and hit him in the head. \n[ASK: did he have concussion] he had no concussion",
+      "pastInfections": [],
+      "pastInfectionsDetails": "",
+      "majorIllnesses": "Anxiety disorder",
+      "medications": "Sofradex drops\nLoxamine\nGarlic tablets"
+    },
+    "noiseHistory": {
+      "type": [
+        "recreational"
+      ],
+      "details": "Lawn mowing\n[ASK: did he wear hearing protection] he mostly wore earmuffs for the last 30 years but not before that."
+    },
+    "familyHistory": {
+      "has": true,
+      "details": "Mother in old age - hearing aids after age 75."
+    },
+    "otherConcerns": ""
+  },
+  "updatedAt": "2026-08-06T23:28:48.396Z"
+}

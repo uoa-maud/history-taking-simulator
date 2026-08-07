@@ -1,0 +1,93 @@
+{
+  "id": "case-osca-practice-2-001",
+  "version": "1.0",
+  "createdAt": "2026-07-13T02:16:32.070Z",
+  "meta": {
+    "category": [
+      "Meniere's"
+    ],
+    "difficulty": "moderate",
+    "clinicianNotes": "OSCA practice case. He had a basal cell carcinoma removed from the right side of his neck and radiation treatment last year. He feels his hearing has dropped in the right ear as a result but the doctors deny any connection. In 1984 he was diagnosed with Meniere’s disease and has had worse hearing in his left ear since that time. His Meniere’s symptoms have returned since the radiation treatment. He reports a low pitched tinnitus in his left ear and 4-5 severe bouts of vertigo in the last 12 months. Marine engineer for 5 years and motor racing as a hobby for many years no hearing protection. Cardiac bypass surgery 10 years (quadruple). Split his head open after falling when he was bending down to get something, no concussion."
+  },
+  "patient": {
+    "name": "OSCA Practice Case 2",
+    "age": "72",
+    "occupation": "Retired marine engineer",
+    "pronoun": "he/him",
+    "medicalKnowledge": "basic",
+    "personality": "neutral",
+    "chattiness": 2,
+    "additionalNotes": "",
+    "caregiverName": "",
+    "caregiverRelationship": ""
+  },
+  "history": {
+    "reasonForAppointment": "He had a basal cell carcinoma removed from the right side of his neck and radiation treatment last year. He feels his hearing has dropped in the right ear as a result but the doctors deny any connection. Want to document any hearing changes",
+    "previousHearingTest": {
+      "had": true,
+      "details": "Has been having hearing tests because of his left ear problems in the past.\n[ASK: what did the tests show] They show a left ear with moderate high frequency sensorineural hearing loss with a slight low frequency hearing loss, good mid frequency hearing. The right ear has had a flattish moderate loss."
+    },
+    "hearing": {
+      "betterEar": "left",
+      "decline": "gradual",
+      "declineDetails": "He believes his hearing has gradually dropped in the right ear but quite quickly over the last 2-3 months since radiation treatment. His right ear has had a long standing hearing loss, flattish moderate loss.\n[ASK: does anything else happen with the left ear / any dizziness] He also has a fluctuating hearing loss in the left ear associated with dizziness and a roaring left sided tinnitus and pressure in the ear.\n[ASK: does he know the cause of the right ear loss] Cause unknown, although he has had a CT scan to check it.\n[ASK: why not an MRI] He has a stent in his heart so cannot have an MRI."
+    },
+    "hearingAids": {
+      "current": true,
+      "details": "Has been wearing hearing aids or around 15 years now. Finds them very problematic especially as his hearing has been changing. He feels like the right ear in particular is too quiet now."
+    },
+    "tinnitus": {
+      "present": true,
+      "location": "bothWorseRight",
+      "details": "He used to get tinnitus (low frequency whooshing sounds) in the right ear with his attacks of vertigo, now he just has constant high frequency ringing on that side.\n[ASK: how bad / severity] It's annoying, about 6/10, but he lives with it.\nThe left ear now gives him whooshing sounds that build up before a vertigo attack. He also has high pitched cicada like sounds on that side.\n[ASK: does anything make it worse] Especially if he has not been wearing his hearing aids."
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "both",
+      "details": ""
+    },
+    "balance": {
+      "concern": "vertigo",
+      "details": "Episodic rotary vertigo attacks. First attack was around 40 years ago.\n[ASK: how often do they happen] Attacks occurred randomly, maybe around 1 per month, then stopped after a few years until recently — now he has had four or five attacks in the last six months since the radiotherapy.\n[ASK: how long do they last / any other symptoms] Attacks generally last about an hour and cause nausea and vomiting."
+    },
+    "earHealth": {
+      "experiences": [
+        "auralPressure",
+        "auralPain"
+      ],
+      "details": "He gets pressure in his ears prior to the vertigo attacks.\n[ASK: any ear pain] He gets minor ear pain when flying, and can't dive due to ear pain.\n[ASK: why can't he dive / any past ear injuries] He perforated both eardrums when diving around 55 years ago."
+    },
+    "ent": {
+      "seen": true,
+      "history": [
+        "treatment",
+        "scans"
+      ],
+      "details": "Saw an ENT 40 years ago and was diagnosed with Meniere's disease.\n[ASK: did he have any scans / tests] He had a CT scan around that time due to the asymmetry in his hearing — it was normal; he was not able to have an MRI as he has stents for his heart disease.\n[ASK: has he seen anyone recently / what do they think about the right ear] He has had a more recent visit with the ENT — the specialist does not think the recent changes in his hearing in the right ear are due to his Meniere's disease, but is unsure of the cause.\n[ASK: is he on any treatment / medication for it] He has recently started taking Betahistine to manage the Meniere's disease in the left ear."
+    },
+    "generalHealth": {
+      "hospitalizations": "[ASK: any surgeries or hospitalisations] Cardiac bypass surgery 10 years ago (quadruple).\n[ASK: any other hospitalisations / recent health issues] Basal cell carcinoma removed from right side of the neck with radiotherapy — this was 12 months ago.",
+      "headInjuries": true,
+      "headInjuriesDetails": "Split head open after falling when bending down to get something 2 years ago.\n[ASK: any concussion / effect on hearing] No concussion, no changes in hearing noted, well before recent changes.",
+      "pastInfections": [
+        "cardiovascular"
+      ],
+      "pastInfectionsDetails": "Cardiac bypass surgery 10 years ago (quadruple) managed with medication and review.",
+      "majorIllnesses": "Obesity\nHeart issues.\nMeniere's disease",
+      "medications": ""
+    },
+    "noiseHistory": {
+      "type": [
+        "occupational",
+        "recreational"
+      ],
+      "details": "Worked as marine engineer for 5 years (no hearing protection)\n[ASK: Any noisy hobbies /recreational noise exposure] Races midget cars for 25 years as a hobby (no hearing protection)"
+    },
+    "familyHistory": {
+      "has": true,
+      "details": "Dad had a hearing loss, later in life, likely due to noise, did not wear hearing aids\nBrother also has a hearing loss, due to noise - he was in the army.\n[ASK: Any family members with dizziness or Meniere's disease] No one else has Meniere's disease."
+    },
+    "otherConcerns": ""
+  },
+  "updatedAt": "2026-07-14T08:28:37.617Z"
+}
