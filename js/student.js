@@ -1458,7 +1458,6 @@ function endSession(reason) {
   const secs = String(timerSeconds % 60).padStart(2, '0');
   const duration = mins > 0 ? `${mins}m ${secs}s` : `${timerSeconds}s`;
 
-  document.getElementById('reportPatientName').textContent = activeCase?.patient?.name || 'Patient';
   document.getElementById('reportScore').textContent = `${percent}%`;
   document.getElementById('reportSubtitle').textContent = `${covered} of ${total} areas explored · ${duration}`;
 
@@ -1684,7 +1683,8 @@ function generatePdfReport() {
   const sanitize = s => s.trim().replace(/\s+/g, '_').replace(/[^\w-]/g, '');
   const caseSafe = sanitize(patientName) || 'Case';
   const studentSafe = sanitize(getStudentName()) || 'Student';
-  const dateStr = new Date().toISOString().slice(0, 10);
+  const now = new Date();
+  const dateStr = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
   doc.save(`history-sim ${caseSafe} ${studentSafe} ${dateStr}.pdf`);
 }
 
