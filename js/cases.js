@@ -3,9 +3,23 @@
 const STORAGE_KEY = 'audiology-sim-cases';
 
 export function getCases() {
+  let cases;
   try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    cases = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
   } catch { return []; }
+
+  // Self-heal duplicate ids left over from earlier bugs/imports — keep the
+  // first occurrence of each id and persist the cleaned list.
+  const seen = new Set();
+  const deduped = cases.filter(c => {
+    if (!c.id || seen.has(c.id)) return false;
+    seen.add(c.id);
+    return true;
+  });
+  if (deduped.length !== cases.length) {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(deduped));
+  }
+  return deduped;
 }
 
 export function saveCase(c) {
