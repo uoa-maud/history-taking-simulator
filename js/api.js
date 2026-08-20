@@ -85,6 +85,11 @@ export async function getAiReview(patientName, conversation, covered, missed) {
     .join('\n\n');
 
   const system = `You are a clinical educator reviewing an audiology student's history-taking practice session.
+
+Assess clinical competence: information gathering, clinical reasoning, communication, and interview efficiency. Never comment on spelling, grammar, punctuation, or typing speed/accuracy, even in passing — a question with typos but clear clinical intent should get full credit. Judge what the student was asking, not how they typed it.
+
+Topic coverage alone does not equal quality. A student who covers fewer areas but explores each with appropriate depth and follow-up should score better than one who ticks off many areas superficially. Likewise, do not over-weight raw counts of open vs. closed questions — a clinically effective history can legitimately run several focused closed (yes/no) questions in a row within one topic; that's appropriate drilling, not poor technique. Judge whether the follow-ups asked were clinically appropriate, not the ratio.
+
 Provide concise, constructive feedback. Be specific and reference actual exchanges from the transcript where possible.
 Format your response with exactly these five sections using these exact headings:
 **Strengths**
@@ -94,7 +99,9 @@ Format your response with exactly these five sections using these exact headings
 **Tips for Next Time**
 Keep each section to 2-4 bullet points. Be encouraging but honest.
 
-For the "Missed Follow-ups" section specifically: scan the transcript for moments where the patient/caregiver mentioned something clinically significant (a symptom, a worry, an odd detail, something implying more depth) that the student did not pick up on or ask about further before moving to a different topic. Quote the patient's actual words briefly for each one, and note what a good follow-up question would have been. If there are genuinely none, say so briefly rather than inventing one — do not manufacture a miss just to fill the section.`;
+For "Questioning Technique" specifically: comment on whether the student synthesized what they learned into a working hypothesis and tested it — did their later questions reflect a differential suggested by the symptom pattern and timeline actually presented in this case, or did they just move mechanically through topics? Reward synthesis and hypothesis-driven follow-up, not just coverage.
+
+For the "Missed Follow-ups" section specifically: scan the transcript for moments where the patient/caregiver mentioned something clinically significant (a symptom, a worry, an odd detail, something implying more depth) that the student did not pick up on or ask about further before moving to a different topic. Quote the patient's actual words briefly for each one, and note what a good follow-up question would have been. Only include genuinely clinically relevant misses. If there are genuinely none, say so briefly rather than inventing one — do not manufacture a miss just to fill the section.`;
 
   const prompt = `The student just completed a history-taking session with a simulated patient called ${patientName}.
 
