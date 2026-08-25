@@ -136,6 +136,7 @@ function renderLibrary() {
         <button class="btn btn-sm btn-secondary btn-edit" data-id="${c.id}">Edit</button>
         <button class="btn btn-sm btn-secondary btn-clone" data-id="${c.id}">Clone</button>
         <button class="btn btn-sm btn-secondary btn-export" data-id="${c.id}">Export</button>
+        <button class="btn btn-sm btn-secondary btn-share" data-id="${c.id}">Share link</button>
         <button class="btn btn-sm btn-danger btn-delete" data-id="${c.id}">Delete</button>
       </div>
     </div>`;
@@ -159,6 +160,18 @@ function renderLibrary() {
   grid.querySelectorAll('.btn-export').forEach(btn => {
     btn.addEventListener('click', e => { e.stopPropagation(); exportCase(getCases().find(c => c.id === btn.dataset.id)); });
   });
+  grid.querySelectorAll('.btn-share').forEach(btn => {
+    btn.addEventListener('click', async e => {
+      e.stopPropagation();
+      const url = buildStudentCaseUrl(btn.dataset.id);
+      try {
+        await navigator.clipboard.writeText(url);
+        toast('Share link copied to clipboard', 'success');
+      } catch {
+        toast(url, '');
+      }
+    });
+  });
   grid.querySelectorAll('.btn-delete').forEach(btn => {
     btn.addEventListener('click', e => {
       e.stopPropagation();
@@ -169,6 +182,12 @@ function renderLibrary() {
       }
     });
   });
+}
+
+function buildStudentCaseUrl(caseId) {
+  const base = new URL('student.html', location.href);
+  base.search = new URLSearchParams({ case: caseId }).toString();
+  return base.toString();
 }
 
 function buildTags(c) {

@@ -1,4 +1,4 @@
-import { getCases, loadBundledCases, saveCase, buildSystemPrompt, isPaediatricCase } from './cases.js';
+import { getCases, getCaseById, loadBundledCases, saveCase, buildSystemPrompt, isPaediatricCase } from './cases.js';
 import { sendMessage, getAiReview, getSuggestedQuestions, getSessionToken, setSessionToken, getProxyUrl, setProxyUrl, getStudentName, setStudentName } from './api.js';
 
 // Matches the mobile breakpoint in css/styles.css (@media max-width: 768px).
@@ -993,6 +993,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Load cases for selection
   await populateCaseList();
+  await applyCaseDeepLink();
 
   // UI events
   document.getElementById('btnStartSession')?.addEventListener('click', startSession);
@@ -1104,6 +1105,32 @@ function saveSettings() {
 }
 
 // ── Case selection ──
+function getRequestedCaseIdFromUrl() {
+  const params = new URLSearchParams(location.search);
+  const id = params.get('case');
+  return id && id.trim() ? id.trim() : null;
+}
+
+async function applyCaseDeepLink() {
+  const requestedId = getRequestedCaseIdFromUrl();
+  if (!requestedId) return;
+
+  const match = getCaseById(requestedId);
+  const list = document.getElementById('caseSelectList');
+  const item = list?.querySelector(`.case-select-item[data-id="${CSS.escape(requestedId)}"]`);
+
+  if (!match || !item) {
+    toast('That shared case link could not be found — it may have been removed.', 'error');
+    return;
+  }
+
+  list.querySelectorAll('.case-select-item').forEach(i => i.classList.remove('selected'));
+  item.classList.add('selected');
+  item.scrollIntoView({ block: 'nearest' });
+  document.getElementById('btnStartSession').disabled = false;
+  activeCase = match;
+}
+
 async function populateCaseList() {
   const list = document.getElementById('caseSelectList');
   if (!list) return;
