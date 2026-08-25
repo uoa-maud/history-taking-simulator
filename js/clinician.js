@@ -134,12 +134,12 @@ function renderLibrary() {
       </div>
       <div class="case-card-actions">
         <button class="btn btn-sm btn-secondary btn-edit" data-id="${c.id}">Edit</button>
-        <button class="btn btn-sm btn-secondary btn-clone" data-id="${c.id}">Clone</button>
+        <button class="btn btn-sm btn-secondary btn-share" data-id="${c.id}">Link</button>
         <button class="btn btn-sm btn-secondary btn-export" data-id="${c.id}">Export</button>
         <div class="case-card-menu">
           <button class="btn btn-sm btn-secondary btn-icon btn-more" data-id="${c.id}" aria-label="More actions">&#8942;</button>
           <div class="case-card-menu-dropdown">
-            <button class="btn-share" data-id="${c.id}">Share link</button>
+            <button class="btn-clone" data-id="${c.id}">Clone</button>
             <button class="btn-delete danger" data-id="${c.id}">Delete</button>
           </div>
         </div>
@@ -153,6 +153,7 @@ function renderLibrary() {
   grid.querySelectorAll('.btn-clone').forEach(btn => {
     btn.addEventListener('click', e => {
       e.stopPropagation();
+      btn.closest('.case-card-menu-dropdown')?.classList.remove('open');
       const source = getCases().find(c => c.id === btn.dataset.id);
       if (!source) return;
       currentCase = cloneCase(source);
@@ -177,7 +178,6 @@ function renderLibrary() {
   grid.querySelectorAll('.btn-share').forEach(btn => {
     btn.addEventListener('click', async e => {
       e.stopPropagation();
-      btn.closest('.case-card-menu-dropdown')?.classList.remove('open');
       const url = buildStudentCaseUrl(btn.dataset.id);
       try {
         await navigator.clipboard.writeText(url);
