@@ -377,6 +377,37 @@ body {
 }
 .tag.navy { background: #dbeafe; color: #1d4ed8; }
 .case-card-actions { display: flex; gap: .4rem; margin-top: auto; padding-top: .5rem; border-top: 1px solid var(--slate-100); }
+.case-card-menu { position: relative; margin-left: auto; }
+.case-card-menu-dropdown {
+  display: none;
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + .3rem);
+  min-width: 130px;
+  background: var(--card-bg, #fff);
+  border: 1px solid var(--slate-200, #e2e8f0);
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,.12);
+  padding: .3rem;
+  z-index: 20;
+}
+.case-card-menu-dropdown.open { display: flex; flex-direction: column; gap: .15rem; }
+.case-card-menu-dropdown button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: .4rem .6rem;
+  border: none;
+  background: none;
+  border-radius: 5px;
+  font-size: .85rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--slate-700, #334155);
+}
+.case-card-menu-dropdown button:hover { background: var(--slate-100, #f1f5f9); }
+.case-card-menu-dropdown button.danger { color: #dc2626; }
+.case-card-menu-dropdown button.danger:hover { background: #fef2f2; }
 
 /* ── STUDENT CHAT ── */
 .student-layout {

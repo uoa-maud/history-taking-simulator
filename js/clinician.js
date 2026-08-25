@@ -136,8 +136,13 @@ function renderLibrary() {
         <button class="btn btn-sm btn-secondary btn-edit" data-id="${c.id}">Edit</button>
         <button class="btn btn-sm btn-secondary btn-clone" data-id="${c.id}">Clone</button>
         <button class="btn btn-sm btn-secondary btn-export" data-id="${c.id}">Export</button>
-        <button class="btn btn-sm btn-secondary btn-share" data-id="${c.id}">Share link</button>
-        <button class="btn btn-sm btn-danger btn-delete" data-id="${c.id}">Delete</button>
+        <div class="case-card-menu">
+          <button class="btn btn-sm btn-secondary btn-icon btn-more" data-id="${c.id}" aria-label="More actions">&#8942;</button>
+          <div class="case-card-menu-dropdown">
+            <button class="btn-share" data-id="${c.id}">Share link</button>
+            <button class="btn-delete danger" data-id="${c.id}">Delete</button>
+          </div>
+        </div>
       </div>
     </div>`;
   }).join('');
@@ -160,9 +165,19 @@ function renderLibrary() {
   grid.querySelectorAll('.btn-export').forEach(btn => {
     btn.addEventListener('click', e => { e.stopPropagation(); exportCase(getCases().find(c => c.id === btn.dataset.id)); });
   });
+  grid.querySelectorAll('.btn-more').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      const dropdown = btn.nextElementSibling;
+      const wasOpen = dropdown.classList.contains('open');
+      grid.querySelectorAll('.case-card-menu-dropdown.open').forEach(d => d.classList.remove('open'));
+      if (!wasOpen) dropdown.classList.add('open');
+    });
+  });
   grid.querySelectorAll('.btn-share').forEach(btn => {
     btn.addEventListener('click', async e => {
       e.stopPropagation();
+      btn.closest('.case-card-menu-dropdown')?.classList.remove('open');
       const url = buildStudentCaseUrl(btn.dataset.id);
       try {
         await navigator.clipboard.writeText(url);
@@ -175,6 +190,7 @@ function renderLibrary() {
   grid.querySelectorAll('.btn-delete').forEach(btn => {
     btn.addEventListener('click', e => {
       e.stopPropagation();
+      btn.closest('.case-card-menu-dropdown')?.classList.remove('open');
       if (confirm('Delete this case? This cannot be undone.')) {
         deleteCase(btn.dataset.id);
         renderLibrary();
@@ -183,6 +199,10 @@ function renderLibrary() {
     });
   });
 }
+
+document.addEventListener('click', () => {
+  document.querySelectorAll('.case-card-menu-dropdown.open').forEach(d => d.classList.remove('open'));
+});
 
 function buildStudentCaseUrl(caseId) {
   const base = new URL('student.html', location.href);
