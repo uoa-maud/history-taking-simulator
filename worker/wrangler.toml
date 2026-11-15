@@ -3,4 +3,7 @@ main = "worker.js"
 compatibility_date = "2024-01-01"
 
 [vars]
-ALLOWED_ORIGIN = "https://jakalnz.github.io"
+# ALLOWED_ORIGIN is deliberately unset: the deployed worker answers "*" so the
+# simulators work from uoa-maud.github.io, jakalnz.github.io and local dev.
+# Access is controlled by the SESSION_TOKEN secret instead.
+# ALLOWED_ORIGIN = "https://uoa-maud.github.io"
