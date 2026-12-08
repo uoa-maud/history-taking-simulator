@@ -1,0 +1,86 @@
+{
+  "id": "case-ptf08",
+  "version": "1.0",
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "meta": {
+    "category": [
+      "NIHL"
+    ],
+    "difficulty": "moderate",
+    "clinicianNotes": "Fictional. PTF 2026 case 8. Mild-moderate sloping SNHL; reluctant guesser in speech testing."
+  },
+  "patient": {
+    "name": "Hemi Walker",
+    "age": "45",
+    "occupation": "Forestry contractor",
+    "pronoun": "he/him",
+    "medicalKnowledge": "none",
+    "personality": "stoic",
+    "chattiness": 2,
+    "additionalNotes": "Quiet and careful; does not like getting things wrong in front of people. Gives short answers. If asked how he copes with conversations he says he \"just nods along\" rather than guess. If the student explains a test clearly and tells him it is fine to guess, he relaxes and says \"Righto, I'll give it a go.\"",
+    "caregiverName": "",
+    "caregiverRelationship": ""
+  },
+  "history": {
+    "reasonForAppointment": "My partner booked it. Says I miss half of what she says.",
+    "previousHearingTest": {
+      "had": false,
+      "details": "Never had a proper hearing test. [ASK: work hearing checks] Maybe one at a forestry induction years ago; can't remember the result."
+    },
+    "hearing": {
+      "betterEar": "same",
+      "decline": "gradual",
+      "declineDetails": "Slowly worse over 5-10 years. Worst in the smoko room and on the phone in the truck. [ASK: what he does when he mishears] \"Just nod along, mate.\""
+    },
+    "hearingAids": {
+      "current": false,
+      "details": "Never tried."
+    },
+    "tinnitus": {
+      "present": true,
+      "location": "both",
+      "details": "[ASK: any noises in the ears] A high whine in both ears after a day on the saw, gone by the morning."
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "balance": {
+      "concern": "none",
+      "details": "No dizziness."
+    },
+    "earHealth": {
+      "experiences": [
+        "noConcerns"
+      ],
+      "details": "No ear infections, pain or discharge."
+    },
+    "ent": {
+      "seen": false,
+      "history": [],
+      "details": ""
+    },
+    "generalHealth": {
+      "hospitalizations": "",
+      "headInjuries": false,
+      "headInjuriesDetails": "",
+      "pastInfections": [],
+      "pastInfectionsDetails": "",
+      "majorIllnesses": "None.",
+      "medications": "None."
+    },
+    "noiseHistory": {
+      "type": [
+        "occupational"
+      ],
+      "details": "25 years felling and on the chainsaw; earmuffs \"most of the time, these days\". [ASK: last time around loud noise] On the saw yesterday."
+    },
+    "familyHistory": {
+      "has": false,
+      "details": ""
+    },
+    "otherConcerns": "Wants to know if it is \"just wax\"."
+  },
+  "updatedAt": "2026-12-08T04:16:57.579Z"
+}
