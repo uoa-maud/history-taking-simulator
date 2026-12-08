@@ -1,0 +1,86 @@
+{
+  "id": "case-ptf05",
+  "version": "1.0",
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "meta": {
+    "category": [
+      "Undifferentiated"
+    ],
+    "difficulty": "advanced",
+    "clinicianNotes": "Fictional. PTF 2026 case 5. Right asymmetric SNHL with retrocochlear signs."
+  },
+  "patient": {
+    "name": "Mei Chen",
+    "age": "54",
+    "occupation": "Accountant",
+    "pronoun": "she/her",
+    "medicalKnowledge": "basic",
+    "personality": "anxious",
+    "chattiness": 3,
+    "additionalNotes": "Precise and organised. During results she asks: \"Is it a tumour? My friend had a brain tumour.\" She wants a straight answer.",
+    "caregiverName": "",
+    "caregiverRelationship": ""
+  },
+  "history": {
+    "reasonForAppointment": "My right ear has gradually gone over the last year or so. I use the phone on my left now.",
+    "previousHearingTest": {
+      "had": false,
+      "details": "No previous hearing tests."
+    },
+    "hearing": {
+      "betterEar": "left",
+      "decline": "gradual",
+      "declineDetails": "Right ear gradually worse over about 18 months. [ASK: clarity] Voices on the right sound muffled and \"garbled\", not just quiet."
+    },
+    "hearingAids": {
+      "current": false,
+      "details": ""
+    },
+    "tinnitus": {
+      "present": true,
+      "location": "right",
+      "details": "Constant roaring in the right ear for about a year. Not pulsing. [ASK: how much it bothers you] Noticeable at night."
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "balance": {
+      "concern": "imbalance",
+      "details": "[ASK: dizziness or balance] Not dizzy, but a bit unsteady walking in the dark recently. No spinning."
+    },
+    "earHealth": {
+      "experiences": [
+        "noConcerns"
+      ],
+      "details": "No ear infections, pain or discharge."
+    },
+    "ent": {
+      "seen": false,
+      "history": [],
+      "details": ""
+    },
+    "generalHealth": {
+      "hospitalizations": "",
+      "headInjuries": false,
+      "headInjuriesDetails": "",
+      "pastInfections": [],
+      "pastInfectionsDetails": "",
+      "majorIllnesses": "None.",
+      "medications": "None."
+    },
+    "noiseHistory": {
+      "type": [
+        "none"
+      ],
+      "details": "Office work; no noisy hobbies; no firearms."
+    },
+    "familyHistory": {
+      "has": false,
+      "details": ""
+    },
+    "otherConcerns": "[ASK: worries] A friend had a brain tumour, so she is worried."
+  },
+  "updatedAt": "2026-12-08T01:17:37.069Z"
+}

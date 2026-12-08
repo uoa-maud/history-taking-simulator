@@ -1,0 +1,138 @@
+{
+  "id": "case-ptf09",
+  "version": "1.0",
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "meta": {
+    "category": [
+      "Conductive/Otitis media"
+    ],
+    "difficulty": "moderate",
+    "clinicianNotes": "Fictional. PTF 2026 case 9. Bilateral OME, mild conductive loss."
+  },
+  "patient": {
+    "name": "Ruby Tane",
+    "age": "4",
+    "occupation": "Kindergarten",
+    "pronoun": "she/her",
+    "medicalKnowledge": "basic",
+    "personality": "anxious",
+    "chattiness": 3,
+    "additionalNotes": "Ruby is 4 years 1 month. Mum answers the history.",
+    "caregiverName": "Kiri Tane",
+    "caregiverRelationship": "mother"
+  },
+  "paediatricHistory": {
+    "prenatalAndPerinatal": {
+      "gestationalAge": "39 weeks",
+      "birthWeight": "3.3 kg",
+      "nicuAdmission": false,
+      "perinatalInfections": "",
+      "perinatalHypoxia": false,
+      "jaundice": false,
+      "ototoxicAntibiotics": false,
+      "congenitalAnomalies": ""
+    },
+    "hearingScreening": {
+      "newbornScreening": {
+        "result": "pass",
+        "technology": "AABR",
+        "notes": ""
+      },
+      "b4SchoolCheck": {
+        "result": "",
+        "notes": "Not yet done."
+      },
+      "currentDevices": ""
+    },
+    "speechAndLanguage": {
+      "firstBabble": "About 7 months",
+      "firstWord": "About 14 months",
+      "twoWordCombinations": "About 2.5 years",
+      "currentVocabulary": "Short sentences of 3-4 words",
+      "intelligibility": "Family understand most; strangers about half",
+      "receptiveExpressiveNotes": "Follows one-step instructions well; two-step when she is listening",
+      "languages": "English, some te reo Maori at kindy",
+      "speechLanguageTherapy": "None"
+    },
+    "generalDevelopment": {
+      "grossMotor": "Normal",
+      "fineMotor": "Normal",
+      "cognitive": "No concerns",
+      "social": "Shy with new adults; says \"no\" to anything asked as a question",
+      "earlyIntervention": "None",
+      "schoolProgress": "Kindergarten 3 days a week",
+      "developmentalDiagnoses": "None"
+    },
+    "functionalImpact": {
+      "homeImpact": "Asks \"what?\" a lot; TV loud",
+      "schoolImpact": "Kindy say she does not always respond when called",
+      "socialParticipation": "Plays well one-to-one",
+      "listeningFatigue": "",
+      "noiseExposure": "",
+      "existingSupport": ""
+    },
+    "jcihRiskFactors": []
+  },
+  "history": {
+    "reasonForAppointment": "She says \"what?\" all the time, and kindy say she does not always come when called. The GP sent us after her last ear infection.",
+    "previousHearingTest": {
+      "had": false,
+      "details": "[ASK: newborn screening] Passed her newborn hearing screen. [ASK: B4 School Check] Not done yet."
+    },
+    "hearing": {
+      "betterEar": "same",
+      "decline": "gradual",
+      "declineDetails": "Comes and goes; seems worse when she has a cold. [ASK: TV] Sits close to the TV."
+    },
+    "hearingAids": {
+      "current": false,
+      "details": ""
+    },
+    "tinnitus": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "balance": {
+      "concern": "none",
+      "details": "Mum has not noticed any clumsiness."
+    },
+    "earHealth": {
+      "experiences": [
+        "earInfections"
+      ],
+      "details": "[ASK: how many ear infections] Three this winter, treated with antibiotics. [ASK: most recent] The last one finished about three weeks ago. No discharge. [ASK: snoring or mouth breathing] Snores and breathes through her mouth most nights."
+    },
+    "ent": {
+      "seen": false,
+      "history": [],
+      "details": "Not seen ENT; the GP mentioned a referral."
+    },
+    "generalHealth": {
+      "hospitalizations": "",
+      "headInjuries": false,
+      "headInjuriesDetails": "",
+      "pastInfections": [],
+      "pastInfectionsDetails": "",
+      "majorIllnesses": "None apart from ear infections.",
+      "medications": "None now."
+    },
+    "noiseHistory": {
+      "type": [
+        "none"
+      ],
+      "details": ""
+    },
+    "familyHistory": {
+      "has": false,
+      "details": ""
+    },
+    "otherConcerns": "Speech \"a bit behind her cousin\" of the same age."
+  },
+  "updatedAt": "2026-12-08T01:17:37.078Z"
+}

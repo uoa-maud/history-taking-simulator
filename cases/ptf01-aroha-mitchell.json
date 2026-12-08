@@ -1,0 +1,84 @@
+{
+  "id": "case-ptf01",
+  "version": "1.0",
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "meta": {
+    "category": [
+      "Otosclerosis"
+    ],
+    "difficulty": "moderate",
+    "clinicianNotes": "Fictional. PTF 2026 case 1. Otosclerosis pattern, right ear."
+  },
+  "patient": {
+    "name": "Aroha Mitchell",
+    "age": "38",
+    "occupation": "Office administrator",
+    "pronoun": "she/her",
+    "medicalKnowledge": "basic",
+    "personality": "neutral",
+    "chattiness": 3,
+    "additionalNotes": "Answers what is asked. If asked \"any family history?\" she says \"No, I don't think so\"; only if asked whether anyone in the family had hearing loss or ear problems does she remember her mother's ear operation.",
+    "caregiverName": "",
+    "caregiverRelationship": ""
+  },
+  "history": {
+    "reasonForAppointment": "My right ear has been getting duller for about three years. It got worse after my second baby (now 18 months old).",
+    "previousHearingTest": {
+      "had": false,
+      "details": "Never had a hearing test as an adult."
+    },
+    "hearing": {
+      "betterEar": "left",
+      "decline": "gradual",
+      "declineDetails": "Gradual right-sided dulling over about 3 years, worse after her second pregnancy. [ASK: difficult listening situations] Oddly hears conversation better in noisy places like cafes than at home."
+    },
+    "hearingAids": {
+      "current": false,
+      "details": ""
+    },
+    "tinnitus": {
+      "present": true,
+      "location": "right",
+      "details": "A low hum in the right ear, worse when it is quiet. Not pulsing. [ASK: how much it bothers you] Mildly annoying at night only."
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "balance": {
+      "concern": "none",
+      "details": ""
+    },
+    "earHealth": {
+      "experiences": [
+        "earWax"
+      ],
+      "details": "No pain, discharge or blocked feeling. No ear infections. [ASK: wax or ear cleaning] Gets wax in the left ear; uses cotton buds now and then."
+    },
+    "ent": {
+      "seen": false,
+      "history": [],
+      "details": ""
+    },
+    "generalHealth": {
+      "hospitalizations": "",
+      "headInjuries": false,
+      "headInjuriesDetails": "",
+      "pastInfections": [],
+      "pastInfectionsDetails": "",
+      "majorIllnesses": "None.",
+      "medications": "None regularly."
+    },
+    "noiseHistory": {
+      "type": [],
+      "details": "No noisy work or hobbies."
+    },
+    "familyHistory": {
+      "has": true,
+      "details": "[ASK: anyone in the family with hearing loss or ear problems] Her mother had \"an operation on her ear\" in her 40s because she was going deaf; she now hears well on that side."
+    },
+    "otherConcerns": "Worried she is going deaf like her mother was."
+  },
+  "updatedAt": "2026-12-08T01:17:36.982Z"
+}

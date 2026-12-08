@@ -1,0 +1,86 @@
+{
+  "id": "case-ptf07",
+  "version": "1.0",
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "meta": {
+    "category": [
+      "Presbycusis"
+    ],
+    "difficulty": "advanced",
+    "clinicianNotes": "Fictional. PTF 2026 case 7. Communication through a family interpreter."
+  },
+  "patient": {
+    "name": "Wong Kam-Wah",
+    "age": "77",
+    "occupation": "Retired garment factory machinist",
+    "pronoun": "he/him",
+    "medicalKnowledge": "none",
+    "personality": "neutral",
+    "chattiness": 2,
+    "additionalNotes": "Mr Wong speaks Cantonese only. Every answer comes through his granddaughter Jessie (20), who interprets. Write each reply as Jessie speaking, e.g. \"He says it is mostly the TV...\" Jessie sometimes answers for him from her own view (\"He's fine, he just doesn't listen\") instead of translating - she does this less once the student looks at and speaks to Mr Wong directly and asks Jessie to translate exactly. Long or multi-part questions get only partly translated. Medical words (\"middle ear\", \"tinnitus\", \"family history\") are translated badly, so the answer misses the point until the student rephrases in plain words.",
+    "caregiverName": "",
+    "caregiverRelationship": ""
+  },
+  "history": {
+    "reasonForAppointment": "(Jessie) The family thinks his hearing is bad - he has the TV very loud and misses things at yum cha.",
+    "previousHearingTest": {
+      "had": true,
+      "details": "[ASK: previous hearing tests] A test 2 years ago at a private clinic in the city; hearing aids were recommended but were too expensive. [ASK: results or where] Would agree to the results being requested."
+    },
+    "hearing": {
+      "betterEar": "same",
+      "decline": "gradual",
+      "declineDetails": "Slowly worse over 5-10 years; both ears about the same."
+    },
+    "hearingAids": {
+      "current": false,
+      "details": "Recommended 2 years ago but not bought because of cost."
+    },
+    "tinnitus": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "balance": {
+      "concern": "none",
+      "details": ""
+    },
+    "earHealth": {
+      "experiences": [
+        "auralDrainage"
+      ],
+      "details": "[ASK: ears leaking or infections as a child] The right ear used to leak when he was a boy in Hong Kong. Nothing for many years."
+    },
+    "ent": {
+      "seen": false,
+      "history": [],
+      "details": ""
+    },
+    "generalHealth": {
+      "hospitalizations": "",
+      "headInjuries": false,
+      "headInjuriesDetails": "",
+      "pastInfections": [],
+      "pastInfectionsDetails": "",
+      "majorIllnesses": "Type 2 diabetes.",
+      "medications": "Metformin."
+    },
+    "noiseHistory": {
+      "type": [
+        "occupational"
+      ],
+      "details": "[ASK: work or noisy places] 25 years in a garment factory with rows of sewing machines; no hearing protection."
+    },
+    "familyHistory": {
+      "has": true,
+      "details": "[ASK: anyone in the family with hearing loss, in plain words] His mother was \"deaf when she was old\"."
+    },
+    "otherConcerns": "Jessie: the family would like to know if anything can be done that is affordable."
+  },
+  "updatedAt": "2026-12-08T01:17:37.074Z"
+}

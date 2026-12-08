@@ -1,0 +1,87 @@
+{
+  "id": "case-ptf03",
+  "version": "1.0",
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "meta": {
+    "category": [
+      "NIHL"
+    ],
+    "difficulty": "moderate",
+    "clinicianNotes": "Fictional. PTF 2026 case 3. NIHL with firearm asymmetry; talkative patient."
+  },
+  "patient": {
+    "name": "Barry Thompson",
+    "age": "69",
+    "occupation": "Retired diesel mechanic",
+    "pronoun": "he/him",
+    "medicalKnowledge": "none",
+    "personality": "chatty",
+    "chattiness": 5,
+    "additionalNotes": "Goes off on tangents (fishing trips at Lake Taupo, the grandkids, the old workshop) every two or three questions. If the student redirects him warmly (\"That sounds great - can I take you back to...\"), he gives short, focused answers for the next few questions, then drifts again. If the student just reads questions off a form and ignores what he says, he gets a bit put out: \"I already told you that.\"",
+    "caregiverName": "",
+    "caregiverRelationship": ""
+  },
+  "history": {
+    "reasonForAppointment": "The wife says the TV is too loud. I reckon she mumbles.",
+    "previousHearingTest": {
+      "had": true,
+      "details": "A work hearing check \"years ago\" at the depot; told he had \"a bit of noise damage\". No copy."
+    },
+    "hearing": {
+      "betterEar": "right",
+      "decline": "gradual",
+      "declineDetails": "Slowly worse over about 10 years. Hardest at the pub, family dinners and with the grandkids' voices."
+    },
+    "hearingAids": {
+      "current": false,
+      "details": "Never tried; \"not ready for those yet\"."
+    },
+    "tinnitus": {
+      "present": true,
+      "location": "bothWorseLeft",
+      "details": "[ASK: any noises or sounds in the ears - not \"ringing\"] A hiss, \"like cicadas\", both ears, worse on the left, for years. Only notices it at night. If asked specifically about RINGING he says no."
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "balance": {
+      "concern": "imbalance",
+      "details": "[ASK: dizziness - what it feels like] Light-headed if he stands up quickly; no spinning. [ASK: seen anyone] GP knows; he is on blood pressure tablets."
+    },
+    "earHealth": {
+      "experiences": [
+        "noConcerns"
+      ],
+      "details": "No ear infections, pain or discharge."
+    },
+    "ent": {
+      "seen": false,
+      "history": [],
+      "details": ""
+    },
+    "generalHealth": {
+      "hospitalizations": "",
+      "headInjuries": false,
+      "headInjuriesDetails": "",
+      "pastInfections": [],
+      "pastInfectionsDetails": "",
+      "majorIllnesses": "High blood pressure.",
+      "medications": "Blood pressure tablets (amlodipine)."
+    },
+    "noiseHistory": {
+      "type": [
+        "occupational",
+        "recreational"
+      ],
+      "details": "35 years as a diesel mechanic; ear muffs \"sometimes, later on\". Chainsaw for firewood. [ASK: firearms, hunting or shooting] Duck shooting every season for about 40 years, right-handed, never wore ear protection. [ASK: last time around loud noise] Mowed the lawns this morning."
+    },
+    "familyHistory": {
+      "has": true,
+      "details": "[ASK: anyone in the family with hearing loss] His older brother has worn hearing aids since his 50s (also a shooter). If asked about \"family history\" in those words he says \"No, not really.\""
+    },
+    "otherConcerns": "Wants to hear the grandkids better."
+  },
+  "updatedAt": "2026-12-08T01:17:37.049Z"
+}

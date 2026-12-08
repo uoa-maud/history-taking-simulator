@@ -1,0 +1,89 @@
+{
+  "id": "case-ptf02",
+  "version": "1.0",
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "meta": {
+    "category": [
+      "Conductive/Otitis media"
+    ],
+    "difficulty": "advanced",
+    "clinicianNotes": "Fictional. PTF 2026 case 2. Bilateral conductive; right perforation with chronic discharge."
+  },
+  "patient": {
+    "name": "Tevita Fifita",
+    "age": "61",
+    "occupation": "Retired bus driver",
+    "pronoun": "he/him",
+    "medicalKnowledge": "none",
+    "personality": "relaxed",
+    "chattiness": 3,
+    "additionalNotes": "Easy-going; plays down the ear problems (\"they have always been like that\"). Gives the important details only when asked directly.",
+    "caregiverName": "",
+    "caregiverRelationship": ""
+  },
+  "history": {
+    "reasonForAppointment": "Both ears have been bad for years. My wife says the TV is too loud. The right one leaks sometimes.",
+    "previousHearingTest": {
+      "had": true,
+      "details": "A hearing test about 15 years ago at the hospital ENT clinic. [ASK: what were you told] Told both ears had \"a blockage behind the eardrum\" and that surgery was an option; he did not follow up."
+    },
+    "hearing": {
+      "betterEar": "left",
+      "decline": "gradual",
+      "declineDetails": "Both ears gradually worse over many years; left slightly better."
+    },
+    "hearingAids": {
+      "current": false,
+      "details": ""
+    },
+    "tinnitus": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "balance": {
+      "concern": "vertigo",
+      "details": "[ASK: dizziness] No dizziness in daily life. [ASK: anything that brings it on] Brief spinning when water gets into the right ear when swimming - it settles in a minute."
+    },
+    "earHealth": {
+      "experiences": [
+        "auralDrainage",
+        "earInfections"
+      ],
+      "details": "Ear infections all through childhood. [ASK: discharge] The right ear leaks on and off, sometimes smelly; last time about a month ago. [ASK: pain] No pain. Swims weekly at the pools."
+    },
+    "ent": {
+      "seen": true,
+      "history": [
+        "surgery"
+      ],
+      "details": "[ASK: ear operations] Grommets three times as a child. Saw ENT 15 years ago; offered surgery but did not go back."
+    },
+    "generalHealth": {
+      "hospitalizations": "",
+      "headInjuries": false,
+      "headInjuriesDetails": "",
+      "pastInfections": [],
+      "pastInfectionsDetails": "",
+      "majorIllnesses": "Type 2 diabetes, on tablets.",
+      "medications": "Metformin."
+    },
+    "noiseHistory": {
+      "type": [
+        "none"
+      ],
+      "details": "No noisy work; buses were \"not that loud\"."
+    },
+    "familyHistory": {
+      "has": false,
+      "details": ""
+    },
+    "otherConcerns": "Would like to hear the TV and grandchildren better."
+  },
+  "updatedAt": "2026-12-08T01:17:37.041Z"
+}

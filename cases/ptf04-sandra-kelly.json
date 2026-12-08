@@ -1,0 +1,86 @@
+{
+  "id": "case-ptf04",
+  "version": "1.0",
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "meta": {
+    "category": [
+      "Tinnitus-predominant"
+    ],
+    "difficulty": "moderate",
+    "clinicianNotes": "Fictional. PTF 2026 case 4. Unreliable responder."
+  },
+  "patient": {
+    "name": "Sandra Kelly",
+    "age": "52",
+    "occupation": "Retail manager",
+    "pronoun": "she/her",
+    "medicalKnowledge": "basic",
+    "personality": "anxious",
+    "chattiness": 4,
+    "additionalNotes": "First hearing test and nervous about \"failing\" it. Asks whether she is doing it right.",
+    "caregiverName": "",
+    "caregiverRelationship": ""
+  },
+  "history": {
+    "reasonForAppointment": "I have a high-pitched whistle in my ears and I am worried my hearing is going.",
+    "previousHearingTest": {
+      "had": false,
+      "details": "Never had a hearing test."
+    },
+    "hearing": {
+      "betterEar": "same",
+      "decline": "gradual",
+      "declineDetails": "Not sure; sometimes misses quiet speech."
+    },
+    "hearingAids": {
+      "current": false,
+      "details": ""
+    },
+    "tinnitus": {
+      "present": true,
+      "location": "both",
+      "details": "A high-pitched whistle in both ears for about a year, worse at night. [ASK: how much it bothers you] Makes it hard to get to sleep."
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "balance": {
+      "concern": "none",
+      "details": ""
+    },
+    "earHealth": {
+      "experiences": [
+        "noConcerns"
+      ],
+      "details": ""
+    },
+    "ent": {
+      "seen": false,
+      "history": [],
+      "details": ""
+    },
+    "generalHealth": {
+      "hospitalizations": "",
+      "headInjuries": false,
+      "headInjuriesDetails": "",
+      "pastInfections": [],
+      "pastInfectionsDetails": "",
+      "majorIllnesses": "None.",
+      "medications": "None."
+    },
+    "noiseHistory": {
+      "type": [
+        "recreational"
+      ],
+      "details": "Concerts in her 20s; no noisy work."
+    },
+    "familyHistory": {
+      "has": false,
+      "details": ""
+    },
+    "otherConcerns": "Worried that she will not \"pass\" the test."
+  },
+  "updatedAt": "2026-12-08T01:17:37.061Z"
+}
