@@ -1,0 +1,87 @@
+{
+  "id": "case-ptf06",
+  "version": "1.0",
+  "createdAt": "2026-12-08T00:00:00.000Z",
+  "meta": {
+    "category": [
+      "Presbycusis"
+    ],
+    "difficulty": "advanced",
+    "clinicianNotes": "Fictional. PTF 2026 case 6. Collapsing canal (left) and hypermobile TM (right)."
+  },
+  "patient": {
+    "name": "Joan Whitaker",
+    "age": "81",
+    "occupation": "Retired primary school teacher",
+    "pronoun": "she/her",
+    "medicalKnowledge": "basic",
+    "personality": "neutral",
+    "chattiness": 3,
+    "additionalNotes": "Articulate; finds group conversation and the television hardest.",
+    "caregiverName": "",
+    "caregiverRelationship": ""
+  },
+  "history": {
+    "reasonForAppointment": "My family say I am missing more, especially at the dinner table, and the television has crept up.",
+    "previousHearingTest": {
+      "had": true,
+      "details": "A test about 5 years ago at a private clinic; told \"mild age-related loss\". No hearing aids."
+    },
+    "hearing": {
+      "betterEar": "same",
+      "decline": "gradual",
+      "declineDetails": "Slowly worse over 5-10 years, both ears about the same."
+    },
+    "hearingAids": {
+      "current": false,
+      "details": ""
+    },
+    "tinnitus": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "soundSensitivity": {
+      "present": false,
+      "location": "",
+      "details": ""
+    },
+    "balance": {
+      "concern": "none",
+      "details": "No dizziness. [ASK: falls] No falls."
+    },
+    "earHealth": {
+      "experiences": [
+        "earWax",
+        "earInfections"
+      ],
+      "details": "[ASK: wax or ear cleaning] Gets wax in the left ear; has it syringed by the practice nurse now and then. [ASK: infections, perforation or burst eardrum] A burst right eardrum as a child after an ear infection; it healed on its own. No problems since."
+    },
+    "ent": {
+      "seen": false,
+      "history": [],
+      "details": ""
+    },
+    "generalHealth": {
+      "hospitalizations": "",
+      "headInjuries": false,
+      "headInjuriesDetails": "",
+      "pastInfections": [],
+      "pastInfectionsDetails": "",
+      "majorIllnesses": "High blood pressure.",
+      "medications": "Blood pressure tablets."
+    },
+    "noiseHistory": {
+      "type": [
+        "none"
+      ],
+      "details": "No noisy work or hobbies."
+    },
+    "familyHistory": {
+      "has": false,
+      "details": ""
+    },
+    "otherConcerns": "Wants to keep up with her book club."
+  },
+  "updatedAt": "2026-12-08T01:28:10.162Z"
+}
